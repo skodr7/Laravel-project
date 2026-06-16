@@ -46,7 +46,12 @@ Route::post('/register', [AuthController::class, 'register']);
 
 // مسارات محمية ما تنفتح إلا بعد تسجيل الدخول
 Route::middleware(['auth'])->group(function () {
-    Route::resource('productss', ProductController::class)->except(['index','show']);
+    Route::resource('productss', ProductController::class)->except(['index', 'show']);
 });
 
 
+// // // php artisan serve
+
+// admin =>
+// usrename = "moh@gmail.com"
+// password = "m.hashem"
