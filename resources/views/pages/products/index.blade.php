@@ -11,7 +11,7 @@
         }
 
         .product-card {
-            width:200px;
+            width: 200px;
             /* كان 250px → أصغر */
             height: 380px;
             /* كان 500px → أصغر */
@@ -108,7 +108,7 @@
                 <div class="col-md-4 mb-4">
                     <div class="card product-card">
                         {{-- صورة المنتج --}}
-                        <img src="{{ $product->image ? asset('images/' . $product->image) : 'https://via.placeholder.com/300' }}"
+                        <img src="{{ $product->image ? asset('' . $product->image) : 'https://via.placeholder.com/300' }}"
                             class="card-img-top" alt="{{ $product->name }}">
 
                         <div class="card-body d-flex flex-column">

@@ -55,7 +55,7 @@ class ProductController extends Controller
         if ($request->hasFile('image')) {
             $imageName = time() . '.' . $request->image->extension();
             $request->image->move(public_path('images'), $imageName);
-            $product->image = $imageName;
+            $product->image = 'images/' . $imageName;
         }
 
         $product->save();
@@ -86,8 +86,9 @@ class ProductController extends Controller
         $data = $request->only(['name', 'description', 'price', 'stock']);
 
         if ($request->hasFile('image')) {
-            $imagePath = $request->file('image')->store('products', 'public');
-            $data['image'] = $imagePath;
+            $imageName = time() . '.' . $request->image->extension();
+            $request->image->move(public_path('images'), $imageName);
+            $data['image'] = 'images/' . $imageName;
         }
 
         $product->update($data);

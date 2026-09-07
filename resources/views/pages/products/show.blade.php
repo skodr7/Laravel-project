@@ -8,7 +8,7 @@
             <div class="row g-0">
                 <!-- صورة المنتج -->
                 <div class="col-md-4">
-                    <img src="{{ asset('images/' . $product->image) ?? 'https://via.placeholder.com/400' }}"
+                    <img src="{{ asset('' . $product->image) ?? 'https://via.placeholder.com/400' }}"
                         class="img-fluid rounded-start" alt="{{ $product->name }}">
                 </div>
 
