@@ -53,5 +53,5 @@ Route::middleware(['auth'])->group(function () {
 // // // php artisan serve
 
 // admin =>
-// usrename = "moh@gmail.com"
-// password = "m.hashem"
+// usrename = "admin@gmail.com"
+// password = "123456789"

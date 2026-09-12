@@ -49,7 +49,7 @@ class User extends Authenticatable
 
 
     // // // //
-    protected $table = 'userrs';
+    protected $table = 'users';
 
     public function ratings()
     {
